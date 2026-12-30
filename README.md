@@ -29,4 +29,4 @@
 Автор
 
 MosinNagant1
-Github https://github.com/MosinNagant1
+Github https://github.com/MosinNagantWorks
